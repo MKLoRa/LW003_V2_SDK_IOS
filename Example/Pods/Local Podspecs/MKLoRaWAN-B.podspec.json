@@ -26,7 +26,7 @@
   "subspecs": [
     {
       "name": "CTMediator",
-      "source_files": "MKLoRaWAN-B/Classes/CTMediator/**",
+      "source_files": "MKLoRaWAN-B/Classes/CTMediator/**/*.{h,m}",
       "dependencies": {
         "MKBaseModuleLibrary": [
 
@@ -38,7 +38,7 @@
     },
     {
       "name": "DatabaseManager",
-      "source_files": "MKLoRaWAN-B/Classes/DatabaseManager/**",
+      "source_files": "MKLoRaWAN-B/Classes/DatabaseManager/**/*.{h,m}",
       "dependencies": {
         "MKBaseModuleLibrary": [
 
@@ -50,7 +50,7 @@
     },
     {
       "name": "SDK",
-      "source_files": "MKLoRaWAN-B/Classes/SDK/**",
+      "source_files": "MKLoRaWAN-B/Classes/SDK/**/*.{h,m}",
       "dependencies": {
         "MKBaseBleModule": [
 
@@ -59,7 +59,7 @@
     },
     {
       "name": "Target",
-      "source_files": "MKLoRaWAN-B/Classes/Target/**",
+      "source_files": "MKLoRaWAN-B/Classes/Target/**/*.{h,m}",
       "dependencies": {
         "MKLoRaWAN-B/Functions": [
 
@@ -68,7 +68,7 @@
     },
     {
       "name": "ConnectModule",
-      "source_files": "MKLoRaWAN-B/Classes/ConnectModule/**",
+      "source_files": "MKLoRaWAN-B/Classes/ConnectModule/**/*.{h,m}",
       "dependencies": {
         "MKLoRaWAN-B/SDK": [
 
@@ -80,6 +80,7 @@
     },
     {
       "name": "Functions",
+      "source_files": "MKLoRaWAN-B/Classes/Functions/**/*.{h,m}",
       "dependencies": {
         "MKLoRaWAN-B/SDK": [
 
@@ -108,370 +109,7 @@
         "iOSDFULibrary": [
           "4.13.0"
         ]
-      },
-      "subspecs": [
-        {
-          "name": "AboutPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/AboutPage/Controller/**"
-            }
-          ]
-        },
-        {
-          "name": "AdvertiserPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/AdvertiserPage/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/AdvertiserPage/Model": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/AdvertiserPage/Model/**"
-            }
-          ]
-        },
-        {
-          "name": "DevicePage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/DevicePage/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/DevicePage/Model": [
-
-                ],
-                "MKLoRaWAN-B/Functions/DevicePage/View": [
-
-                ],
-                "MKLoRaWAN-B/Functions/UpdatePage/Controller": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/DevicePage/Model/**"
-            },
-            {
-              "name": "View",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/DevicePage/View/**"
-            }
-          ]
-        },
-        {
-          "name": "FilterCondition",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/FilterCondition/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/FilterCondition/Model": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/FilterCondition/Model/**"
-            }
-          ]
-        },
-        {
-          "name": "FilterOptions",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/FilterOptions/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/FilterOptions/Model": [
-
-                ],
-                "MKLoRaWAN-B/Functions/FilterOptions/View": [
-
-                ],
-                "MKLoRaWAN-B/Functions/FilterCondition/Controller": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/FilterOptions/Model/**"
-            },
-            {
-              "name": "View",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/FilterOptions/View/**"
-            }
-          ]
-        },
-        {
-          "name": "LoRaPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/LoRaPage/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/LoRaPage/Model": [
-
-                ],
-                "MKLoRaWAN-B/Functions/LoRaSettingPage/Controller": [
-
-                ],
-                "MKLoRaWAN-B/Functions/NetworkCheck/Controller": [
-
-                ],
-                "MKLoRaWAN-B/Functions/MulticastGroup/Controller": [
-
-                ],
-                "MKLoRaWAN-B/Functions/PayloadPage/Controller": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/LoRaPage/Model/**"
-            }
-          ]
-        },
-        {
-          "name": "LoRaSettingPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/LoRaSettingPage/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/LoRaSettingPage/Model": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/LoRaSettingPage/Model/**"
-            }
-          ]
-        },
-        {
-          "name": "MulticastGroup",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/MulticastGroup/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/MulticastGroup/Model": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/MulticastGroup/Model/**"
-            }
-          ]
-        },
-        {
-          "name": "NetworkCheck",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/NetworkCheck/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/NetworkCheck/Model": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/NetworkCheck/Model/**"
-            }
-          ]
-        },
-        {
-          "name": "PayloadPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/PayloadPage/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/PayloadPage/Model": [
-
-                ],
-                "MKLoRaWAN-B/Functions/PayloadPage/View": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/PayloadPage/Model/**"
-            },
-            {
-              "name": "View",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/PayloadPage/View/**"
-            }
-          ]
-        },
-        {
-          "name": "ScannerPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/ScannerPage/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/ScannerPage/Model": [
-
-                ],
-                "MKLoRaWAN-B/Functions/ScannerPage/View": [
-
-                ],
-                "MKLoRaWAN-B/Functions/FilterOptions/Controller": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/ScannerPage/Model/**"
-            },
-            {
-              "name": "View",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/ScannerPage/View/**"
-            }
-          ]
-        },
-        {
-          "name": "ScanPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/ScanPage/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/ScanPage/Model": [
-
-                ],
-                "MKLoRaWAN-B/Functions/ScanPage/View": [
-
-                ],
-                "MKLoRaWAN-B/Functions/TabBarPage/Controller": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/ScanPage/Model/**"
-            },
-            {
-              "name": "View",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/ScanPage/View/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/ScanPage/Model": [
-
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "name": "SettingPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/SettingPage/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/SettingPage/Model": [
-
-                ],
-                "MKLoRaWAN-B/Functions/SettingPage/View": [
-
-                ],
-                "MKLoRaWAN-B/Functions/AdvertiserPage/Controller": [
-
-                ],
-                "MKLoRaWAN-B/Functions/SynDataPage/Controller": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/SettingPage/Model/**"
-            },
-            {
-              "name": "View",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/SettingPage/View/**"
-            }
-          ]
-        },
-        {
-          "name": "SynDataPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/SynDataPage/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/SynDataPage/View": [
-
-                ]
-              }
-            },
-            {
-              "name": "View",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/SynDataPage/View/**"
-            }
-          ]
-        },
-        {
-          "name": "TabBarPage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/TabBarPage/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/LoRaPage/Controller": [
-
-                ],
-                "MKLoRaWAN-B/Functions/ScannerPage/Controller": [
-
-                ],
-                "MKLoRaWAN-B/Functions/SettingPage/Controller": [
-
-                ],
-                "MKLoRaWAN-B/Functions/DevicePage/Controller": [
-
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "name": "UpdatePage",
-          "subspecs": [
-            {
-              "name": "Controller",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/UpdatePage/Controller/**",
-              "dependencies": {
-                "MKLoRaWAN-B/Functions/UpdatePage/Model": [
-
-                ]
-              }
-            },
-            {
-              "name": "Model",
-              "source_files": "MKLoRaWAN-B/Classes/Functions/UpdatePage/Model/**"
-            }
-          ]
-        }
-      ]
+      }
     }
   ]
 }
