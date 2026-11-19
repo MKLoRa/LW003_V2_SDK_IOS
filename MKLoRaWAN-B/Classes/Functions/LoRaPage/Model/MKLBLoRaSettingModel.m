@@ -13,11 +13,30 @@
 #import "MKLBInterface.h"
 #import "MKLBInterface+MKLBConfig.h"
 
+@implementation MKLBLoRaSettingConfigModel
+
+- (instancetype)init {
+    if (self = [super init]) {
+        _supportClassType = YES;
+        _supportMessageType = YES;
+        _supportServerPlatform = NO;
+        _supportMaxRetransmissionTimes = NO;
+        _supportADRACK = NO;
+        _supportTransmissions = NO;
+        _supportStandaloneSetting = YES;
+    }
+    return self;
+}
+
+@end
+
 @interface MKLBLoRaSettingModel ()
 
 @property (nonatomic, strong)dispatch_queue_t readQueue;
 
 @property (nonatomic, strong)dispatch_semaphore_t semaphore;
+
+@property (nonatomic, strong)MKLBLoRaSettingConfigModel *configModel;
 
 @end
 
@@ -758,7 +777,55 @@
     return list;
 }
 
+#pragma mark - MKLoRaFullSettingPageProtocol
+- (NSInteger)currentRegion {
+    return self.region;
+}
+
+- (NSArray <NSString *>*)RegionList {
+    return @[@"AS923",@"AU915",@"CN470",@"CN779",@"EU433",@"EU868",@"KR920",@"IN865",@"US915",@"RU864"];
+}
+
+- (BOOL)supportClassType {
+    return self.configModel.supportClassType;
+}
+
+- (BOOL)supportMessageType {
+    return self.configModel.supportMessageType;
+}
+
+- (BOOL)supportServerPlatform {
+    return self.configModel.supportServerPlatform;
+}
+
+- (BOOL)supportMaxRetransmissionTimes {
+    return self.configModel.supportMaxRetransmissionTimes;
+}
+
+- (BOOL)supportADRACK {
+    return self.configModel.supportADRACK;
+}
+
+- (BOOL)supportTransmissions {
+    return self.configModel.supportTransmissions;
+}
+
+- (BOOL)supportStandaloneSetting {
+    return self.configModel.supportStandaloneSetting;
+}
+
+- (NSString *)dutyCycleNoteMsg {
+    return @"*It is only used for EU868,CN779, EU433,,and RU864. Off: The uplink report interval will not be limit by region freqency. On:The uplink report interval will be limit by region freqency.";
+}
+
 #pragma mark - getter
+- (MKLBLoRaSettingConfigModel *)configModel {
+    if (!_configModel) {
+        _configModel = [[MKLBLoRaSettingConfigModel alloc] init];
+    }
+    return _configModel;
+}
+
 - (dispatch_semaphore_t)semaphore {
     if (!_semaphore) {
         _semaphore = dispatch_semaphore_create(0);

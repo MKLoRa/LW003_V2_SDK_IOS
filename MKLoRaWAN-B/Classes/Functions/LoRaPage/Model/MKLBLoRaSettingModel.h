@@ -8,9 +8,25 @@
 
 #import <Foundation/Foundation.h>
 
+#import "MKLoRaFullSettingPageProtocol.h"
+
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKLBLoRaSettingModel : NSObject
+@interface MKLBLoRaSettingConfigModel : NSObject
+
+@property (nonatomic, assign)BOOL supportClassType;
+@property (nonatomic, assign)BOOL supportMessageType;
+@property (nonatomic, assign)BOOL supportServerPlatform;
+@property (nonatomic, assign)BOOL supportMaxRetransmissionTimes;
+@property (nonatomic, assign)BOOL supportADRACK;
+@property (nonatomic, assign)BOOL supportTransmissions;
+@property (nonatomic, assign)BOOL supportStandaloneSetting;
+
+@end
+
+@interface MKLBLoRaSettingModel : NSObject <MKLoRaFullSettingPageProtocol>
+
+@property (nonatomic, strong, readonly)MKLBLoRaSettingConfigModel *configModel;
 
 //1:ABP,2:OTAA
 @property (nonatomic, assign)NSInteger modem;
@@ -79,6 +95,9 @@ NS_ASSUME_NONNULL_BEGIN
 /// 用户主动选择了region，底部高级设置需要按照需求设置为默认值
 - (void)configAdvanceSettingDefaultParams;
 
+- (NSInteger)currentRegion;
+
+- (NSArray <NSString *>*)RegionList;
 - (NSArray <NSString *>*)CHLValueList;
 - (NSArray <NSString *>*)CHHValueList;
 - (NSArray <NSString *>*)DRValueList;

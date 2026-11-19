@@ -22,7 +22,8 @@
 
 #import "MKLBLoRaDataModel.h"
 
-#import "MKLBLoRaSettingController.h"
+#import "MKLoRaFullSettingController.h"
+#import "MKLBLoRaSettingModel.h"
 #import "MKLBNetworkCheckController.h"
 #import "MKLBMulticastGroupController.h"
 #import "MKLBUplinkPayloadController.h"
@@ -89,7 +90,7 @@ MKTextFieldCellDelegate>
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath {
     if (indexPath.section == 0 && indexPath.row == 0) {
         //LoRa Setting
-        MKLBLoRaSettingController *vc = [[MKLBLoRaSettingController alloc] init];
+        MKLoRaFullSettingController *vc = [[MKLoRaFullSettingController alloc] initWithProtocol:[[MKLBLoRaSettingModel alloc] init]];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
