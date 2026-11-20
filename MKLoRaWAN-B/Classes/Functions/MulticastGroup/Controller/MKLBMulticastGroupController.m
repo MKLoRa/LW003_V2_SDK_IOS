@@ -201,7 +201,7 @@ mk_textSwitchCellDelegate>
 #pragma mark - UI
 - (void)loadSubViews {
     self.defaultTitle = @"Multicast Group";
-    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-B", @"MKLBMulticastGroupController", @"lb_slotSaveIcon.png") forState:UIControlStateNormal];
+    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-B", @"MKLBMulticastGroupController", @"lb_slotSaveIcon@2x.png") forState:UIControlStateNormal];
     [self.view addSubview:self.tableView];
     [self.tableView mas_makeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);

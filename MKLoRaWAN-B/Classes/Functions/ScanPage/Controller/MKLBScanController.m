@@ -450,7 +450,7 @@ MKLBTabBarControllerDelegate>
 #pragma mark - UI
 - (void)loadSubViews {
     [self.view setBackgroundColor:RGBCOLOR(237, 243, 250)];
-    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-B", @"MKLBScanController", @"lb_scanRightAboutIcon.png") forState:UIControlStateNormal];
+    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-B", @"MKLBScanController", @"lb_scanRightAboutIcon@2x.png") forState:UIControlStateNormal];
     self.defaultTitle = @"DEVICE(0)";
     UIView *topView = [[UIView alloc] init];
     topView.backgroundColor = RGBCOLOR(237, 243, 250);

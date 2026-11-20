@@ -377,7 +377,7 @@ MKTextButtonCellDelegate>
 #pragma mark - UI
 - (void)loadSubViews {
     self.defaultTitle = @"Uplink Payload";
-    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-B", @"MKLBUplinkPayloadController", @"lb_slotSaveIcon.png") forState:UIControlStateNormal];
+    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-B", @"MKLBUplinkPayloadController", @"lb_slotSaveIcon@2x.png") forState:UIControlStateNormal];
     [self.view addSubview:self.tableView];
     [self.tableView mas_makeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);
