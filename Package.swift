@@ -15,7 +15,7 @@ let package = Package(
         .package(url: "https://github.com/ccgus/fmdb.git", from: "2.7.0"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseBleModule.git", from: "1.1.6"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKCustomUIModule.git", from: "2.1.17"),
-        .package(url: "https://github.com/MOKO-iOS-Base-Library/LoRaCommonModule.git", from: "0.1.41"),
+        .package(url: "https://github.com/MOKO-iOS-Base-Library/LoRaCommonModule.git", from: "0.1.51"),
         .package(url: "https://github.com/nordicsemi/IOS-DFU-Library.git", from: "4.17.0"),
     ],
     targets: [
@@ -76,9 +76,6 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/SettingPage/Controller"),
                 .headerSearchPath("Classes/Functions/SettingPage/Model"),
                 .headerSearchPath("Classes/Functions/SettingPage/View"),
-                .headerSearchPath("Classes/Functions/SynDataPage/Controller"),
-                .headerSearchPath("Classes/Functions/SynDataPage/Parser"),
-                .headerSearchPath("Classes/Functions/SynDataPage/View"),
                 .headerSearchPath("Classes/Functions/TabBarPage/Controller"),
                 .headerSearchPath("Classes/Functions/UpdatePage/Controller"),
                 .headerSearchPath("Classes/Functions/UpdatePage/Model"),

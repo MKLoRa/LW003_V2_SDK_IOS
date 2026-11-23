@@ -29,7 +29,9 @@
 #import "MKLBTriggerSensitivityView.h"
 
 #import "MKLBAdvertiserController.h"
-#import "MKLBSynDataController.h"
+#import "MKLoRaSynDataController.h"
+
+#import "MKLBSynDataModel.h"
 
 @interface MKLBSettingController ()<UITableViewDelegate,
 UITableViewDataSource,
@@ -102,7 +104,8 @@ MKTextButtonCellDelegate>
         return;
     }
     if (indexPath.section == 0 && indexPath.row == 2) {
-        MKLBSynDataController *vc = [[MKLBSynDataController alloc] init];
+        MKLoRaSynDataController *vc = [[MKLoRaSynDataController alloc] init];
+        vc.protocol = [[MKLBSynDataModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
