@@ -28,7 +28,8 @@
 
 @interface MKLBFilterOptionsController ()<UITableViewDelegate,
 UITableViewDataSource,
-MKLBFilterConditionCellDelegate>
+MKLBFilterConditionCellDelegate,
+MKTextButtonCellDelegate>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;
 

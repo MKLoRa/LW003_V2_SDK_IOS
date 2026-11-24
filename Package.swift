@@ -15,8 +15,7 @@ let package = Package(
         .package(url: "https://github.com/ccgus/fmdb.git", from: "2.7.0"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseBleModule.git", from: "1.1.6"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKCustomUIModule.git", from: "2.1.17"),
-        .package(url: "https://github.com/MOKO-iOS-Base-Library/LoRaCommonModule.git", from: "0.1.51"),
-        .package(url: "https://github.com/nordicsemi/IOS-DFU-Library.git", from: "4.17.0"),
+        .package(url: "https://github.com/MOKO-iOS-Base-Library/LoRaCommonModule.git", from: "0.1.59"),
     ],
     targets: [
         .target(
@@ -35,7 +34,6 @@ let package = Package(
                 "MKCustomUIModule",
                 .product(name: "MKLoRaCommonModule", package: "LoRaCommonModule"),
                 .product(name: "FMDB", package: "fmdb"),
-                .product(name: "NordicDFU", package: "ios-dfu-library"),
             ],
             path: "MKLoRaWAN-B",
             exclude: ["Classes/SDK"],
@@ -47,7 +45,6 @@ let package = Package(
                 .headerSearchPath("Classes/DatabaseManager"),
                 .headerSearchPath("Classes/SDK"),
                 .headerSearchPath("Classes/Target"),
-                .headerSearchPath("Classes/Functions/AboutPage/Controller"),
                 .headerSearchPath("Classes/Functions/AdvertiserPage/Controller"),
                 .headerSearchPath("Classes/Functions/AdvertiserPage/Model"),
                 .headerSearchPath("Classes/Functions/DevicePage/Controller"),
@@ -77,8 +74,6 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/SettingPage/Model"),
                 .headerSearchPath("Classes/Functions/SettingPage/View"),
                 .headerSearchPath("Classes/Functions/TabBarPage/Controller"),
-                .headerSearchPath("Classes/Functions/UpdatePage/Controller"),
-                .headerSearchPath("Classes/Functions/UpdatePage/Model"),
             ],
             linkerSettings: [
                 .linkedFramework("UIKit"),

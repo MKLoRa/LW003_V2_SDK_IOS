@@ -330,7 +330,7 @@
     if (self.rawDataIson) {
         rules = (self.rawDataWhiteListIson ? mk_lb_filterRules_reverse : mk_lb_filterRules_forward);
     }
-    [MKLBInterface lb_configBLEFilterDeviceRawDataWithType:self.rulesType rules:rules rawDataList:list sucBlock:^{
+    [MKLBInterface lb_configBLEFilterDeviceRawDataWithType:self.rulesType rules:rules rawDataList:(NSArray<mk_lb_BLEFilterRawDataProtocol> *)list sucBlock:^{
         success = YES;
         dispatch_semaphore_signal(self.semaphore);
     } failedBlock:^(NSError * _Nonnull error) {

@@ -10,7 +10,9 @@
 
 #import "MKLBScanController.h"
 
-#import "MKLBAboutController.h"
+#import "MKLoRaAboutController.h"
+
+#import "MKLBAboutModel.h"
 
 @implementation Target_LoRaWANB_Module
 
@@ -20,7 +22,9 @@
 }
 
 - (UIViewController *)Action_LoRaWANB_Module_AboutController:(NSDictionary *)params {
-    return [[MKLBAboutController alloc] init];
+    MKLoRaAboutController *vc = [[MKLoRaAboutController alloc] init];
+    vc.protocol = [[MKLBAboutModel alloc] init];
+    return vc;
 }
 
 @end

@@ -21,7 +21,9 @@
 
 #import "MKLBDeviceInfoDataModel.h"
 
-#import "MKLBUpdateController.h"
+#import "MKLoRaUpdateController.h"
+
+#import "MKLBUpdateModel.h"
 
 @interface MKLBDeviceInfoController ()<UITableViewDelegate,
 UITableViewDataSource,
@@ -116,7 +118,8 @@ MKLBFirmwareCellDelegate>
 
 #pragma mark - MKLBFirmwareCellDelegate
 - (void)mk_firmwareButtonMethod {
-    MKLBUpdateController *vc = [[MKLBUpdateController alloc] init];
+    MKLoRaUpdateController *vc = [[MKLoRaUpdateController alloc] init];
+    vc.protocol = [[MKLBUpdateModel alloc] init];
     [self.navigationController pushViewController:vc animated:YES];
 }
 

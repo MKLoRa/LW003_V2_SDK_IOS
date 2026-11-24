@@ -55,7 +55,9 @@
 }
 
 - (void)keepAlive {
-    [MKLBInterface lb_readLorawanTimeSyncIntervalWithSucBlock:nil failedBlock:nil];
+    [MKLBInterface lb_readLorawanTimeSyncIntervalWithSucBlock:^(id  _Nonnull returnData) {
+    } failedBlock:^(NSError * _Nonnull error) {
+    }];
 }
 
 - (NSDictionary *)parseSynDataSummary:(NSString *)content {
