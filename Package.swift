@@ -15,7 +15,7 @@ let package = Package(
         .package(url: "https://github.com/ccgus/fmdb.git", from: "2.7.0"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseBleModule.git", from: "1.1.6"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKCustomUIModule.git", from: "2.1.17"),
-        .package(url: "https://github.com/MOKO-iOS-Base-Library/LoRaCommonModule.git", from: "0.1.71"),
+        .package(url: "https://github.com/MOKO-iOS-Base-Library/LoRaCommonModule.git", from: "0.1.75"),
     ],
     targets: [
         .target(
@@ -57,8 +57,6 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/FilterOptions/View"),
                 .headerSearchPath("Classes/Functions/LoRaPage/Controller"),
                 .headerSearchPath("Classes/Functions/LoRaPage/Model"),
-                .headerSearchPath("Classes/Functions/MulticastGroup/Controller"),
-                .headerSearchPath("Classes/Functions/MulticastGroup/Model"),
                 .headerSearchPath("Classes/Functions/NetworkCheck/Controller"),
                 .headerSearchPath("Classes/Functions/NetworkCheck/Model"),
                 .headerSearchPath("Classes/Functions/PayloadPage/Controller"),

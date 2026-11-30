@@ -23,7 +23,28 @@
 
 @implementation MKLBMulticastGroupModel
 
-- (void)readWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError * error))failedBlock {
+#pragma mark - MKLoRaMulticaseGroupPageProtocol
+- (NSString *)multicaseGroupPageTitle {
+    return @"Multicast Group";
+}
+
+- (UIFont *)multicaseGroupPageSwitchMsgFont {
+    return MKFont(18.f);
+}
+
+- (UIColor *)multicaseGroupPageSwitchMsgColor {
+    return NAVBAR_COLOR_MACROS;
+}
+
+- (UIImage *)multicaseGroupPageSaveIcon {
+    return LOADICON(@"MKLoRaWAN-B", @"MKLBMulticastGroupModel", @"lb_slotSaveIcon@2x.png");
+}
+
+- (NSString *)multicaseGroupPageSuccessMsg {
+    return @"Success!";
+}
+
+- (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError * error))failedBlock {
     dispatch_async(self.readQueue, ^{
         if (![self readMulticastStatus]) {
             [self operationFailedBlockWithMsg:@"Read Multicast Status Error" block:failedBlock];
@@ -49,7 +70,7 @@
     });
 }
 
-- (void)configWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError * error))failedBlock {
+- (void)configDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError * error))failedBlock {
     dispatch_async(self.readQueue, ^{
         if (![self checkParams]) {
             [self operationFailedBlockWithMsg:@"Opps！Save failed. Please check the input characters and try again." block:failedBlock];

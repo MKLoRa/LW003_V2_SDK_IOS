@@ -25,7 +25,8 @@
 #import "MKLoRaFullSettingController.h"
 #import "MKLBLoRaSettingModel.h"
 #import "MKLBNetworkCheckController.h"
-#import "MKLBMulticastGroupController.h"
+#import "MKLoRaMulticaseGroupController.h"
+#import "MKLBMulticastGroupModel.h"
 #import "MKLBUplinkPayloadController.h"
 
 @interface MKLBLoRaController ()<UITableViewDelegate,
@@ -102,7 +103,8 @@ MKTextFieldCellDelegate>
     }
     if (indexPath.section == 0 && indexPath.row == 2) {
         //Multicast Setting
-        MKLBMulticastGroupController *vc = [[MKLBMulticastGroupController alloc] init];
+        MKLoRaMulticaseGroupController *vc = [[MKLoRaMulticaseGroupController alloc] init];
+        vc.protocol = [[MKLBMulticastGroupModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }

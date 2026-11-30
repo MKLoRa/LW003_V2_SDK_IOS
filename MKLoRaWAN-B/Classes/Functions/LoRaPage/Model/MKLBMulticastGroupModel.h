@@ -8,9 +8,11 @@
 
 #import <Foundation/Foundation.h>
 
+#import "MKLoRaMulticaseGroupPageProtocol.h"
+
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKLBMulticastGroupModel : NSObject
+@interface MKLBMulticastGroupModel : NSObject <MKLoRaMulticaseGroupPageProtocol>
 
 @property (nonatomic, assign)BOOL isOn;
 
@@ -20,9 +22,9 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, copy)NSString *mcNwkSkey;
 
-- (void)readWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
+- (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
 
-- (void)configWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
+- (void)configDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
 
 @end
 
