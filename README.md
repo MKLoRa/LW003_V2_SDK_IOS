@@ -37,7 +37,7 @@ Swift Package Manager
 MKLoRaWAN-B is available through Swift Package Manager. To install it, simply add the following line to your Package.swift dependencies:
 
 ```swift
-.package(url: "https://github.com/lovexiaoxia/MKLoRaWAN-B.git", from: "0.1.0")
+.package(url: "https://github.com/MKLoRa/LW003_V2_SDK_IOS.git", from: "1.0.0")
 ```
 
 Or add it via Xcode: File → Add Packages... and enter the repository URL.
